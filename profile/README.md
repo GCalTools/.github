@@ -12,11 +12,12 @@ Install our software:
 - Sheets2GCal: https://workspace.google.com/marketplace/app/sheets2gcal/137564231775
 - GTasksToolkit: https://www.gcaltools.com/gtaskstoolkit
 - GCalExtras: https://www.gcaltools.com/gcalextras
-- GCalPlus: https://chrome.google.com/webstore/detail/google-calendar-plus/mjelhipeelammmhpghkpigkdonihkakj
-- KeepManager: https://www.gcaltools.com/#keep-manager
+- GCalPlus: https://www.gcaltools.com/gcalplus
+- KeepManager: https://www.gcaltools.com/keep-manager
+- ContactSwap: https://www.gcaltools.com/contactswap
+- Calendar Cards: https://www.gcaltools.com/calendar-cards
 - Excelendar: https://excelendar.com
 - Pay2Book: https://pay2book.app
-- ContactSwap: https://www.gcaltools.com/contactswap
 
 Manage your account:
 
