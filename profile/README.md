@@ -4,12 +4,12 @@ Helping you manage Online Calendars since 2010
 <!--
 -->
 
-For an overview of all our tools: https://www.gcaltools.com/
+For an overview of all our tools: https://www.gcaltools.com
 
-Install our software:
+Our software:
 
 - GCalToolkit: https://www.gcaltoolkit.com
-- Sheets2GCal: https://workspace.google.com/marketplace/app/sheets2gcal/137564231775
+- Sheets2GCal: https://www.sheets2gcal.com
 - GTasksToolkit: https://www.gcaltools.com/gtaskstoolkit
 - GCalExtras: https://www.gcaltools.com/gcalextras
 - GCalPlus: https://www.gcaltools.com/gcalplus
@@ -17,12 +17,13 @@ Install our software:
 - ContactSwap: https://www.gcaltools.com/contactswap
 - Calendar Cards: https://www.gcaltools.com/calendar-cards
 - Excelendar: https://excelendar.com
+- Excelendar PWA: https://app.excelendar.com
 - Pay2Book: https://pay2book.app
 
 Manage your account:
 
-- GCalToolkit & GTasksToolkit: https://www.gcaltoolkit.com
-- Sheets2GCal & GCalExtras: https://www.sheets2gcal.com
+- GCalToolkit: https://www.gcaltoolkit.com
+- Sheets2GCal: https://www.sheets2gcal.com
 - Excelendar: https://app.excelendar.com/portal
 
 To report issues please contact me by email or report on Github:
